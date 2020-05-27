@@ -1,9 +1,9 @@
 Welcome to the iomemory-vsl wiki!
 
-<Overview>
+-Overview
 
-<Supporting Notes>
+-Supporting Notes
 
-<Procedure>
+-Procedure
 
-<Troubleshooting>
+-Troubleshooting
